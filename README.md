@@ -1,6 +1,6 @@
 # Mi Once
 
-App para administrar a tu equipo de fútbol 11 (por defecto **FC Tlacoapa**, el nombre se cambia en Ajustes).
+App para administrar a tu equipo de fútbol 11 
 
 ## Cómo abrirla
 1. Descomprime el .zip.
